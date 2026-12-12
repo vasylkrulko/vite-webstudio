@@ -1,8 +1,10 @@
 import { defineConfig } from 'vite';
 import injectHTML from 'vite-plugin-html-inject';
 import FullReload from 'vite-plugin-full-reload';
-export default defineConfig(({ command }) => ({
-  base: command === 'build' ? '/vite-webstudio/' : '/',
+
+export default defineConfig(({ mode }) => ({
+  base: mode === 'github' ? '/vite-webstudio/' : '/',
+
   plugins: [injectHTML(), FullReload(['./partials/*.html'])],
 
   build: {
