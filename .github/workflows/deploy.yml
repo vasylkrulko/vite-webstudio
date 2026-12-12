@@ -21,7 +21,7 @@ jobs:
       - name: Install deps
         run: npm install
       - name: Build
-        run: npm run build
+        run: npm run build:github
       - name: Deploy
         uses: peaceiris/actions-gh-pages@329bcc8f12caed2cefe5a5b80781499a6f3b361b # v4
         with:
